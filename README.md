@@ -53,7 +53,7 @@ Deakin University, Melbourne, Australia
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: Add your LinkedIn profile URL
+- 💼 LinkedIn: www.linkedin.com/in/vasmai-avvaru 
 - 💻 GitHub: https://github.com/Vasmai1610
 
 ⭐ Explore my repositories to see my work in Data Science, Analytics, AI and Cloud Technologies.
